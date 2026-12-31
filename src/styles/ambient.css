@@ -1,0 +1,89 @@
+.athar-ambient {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  background-color: var(--bg-canvas);
+}
+
+.athar-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(95px);
+  will-change: transform, opacity;
+  opacity: 0.9;
+}
+
+.athar-orb--primary {
+  width: 560px;
+  height: 560px;
+  top: -180px;
+  inset-inline-start: -120px;
+  background: radial-gradient(
+    circle at center,
+    rgba(91, 59, 130, 0.13) 0%,
+    rgba(164, 134, 206, 0.07) 45%,
+    transparent 74%
+  );
+  animation: orb-drift-a 26s var(--ease-calm) infinite alternate;
+}
+
+.athar-orb--secondary {
+  width: 620px;
+  height: 520px;
+  bottom: -210px;
+  inset-inline-end: -140px;
+  background: radial-gradient(
+    circle at center,
+    rgba(128, 96, 174, 0.11) 0%,
+    rgba(208, 192, 235, 0.08) 48%,
+    transparent 75%
+  );
+  animation: orb-drift-b 32s var(--ease-calm) infinite alternate;
+}
+
+.athar-orb--whisper {
+  width: 440px;
+  height: 440px;
+  top: 38%;
+  inset-inline-end: 26%;
+  background: radial-gradient(
+    circle at center,
+    rgba(222, 210, 242, 0.24) 0%,
+    transparent 72%
+  );
+}
+
+@keyframes orb-drift-a {
+  from { transform: translate3d(0, 0, 0) scale(1); }
+  to { transform: translate3d(-24px, 28px, 0) scale(1.06); }
+}
+
+@keyframes orb-drift-b {
+  from { transform: translate3d(0, 0, 0) scale(1); }
+  to { transform: translate3d(28px, -20px, 0) scale(1.05); }
+}
+
+.glass-surface {
+  background: var(--glass-surface);
+  backdrop-filter: blur(var(--glass-blur)) saturate(1.18);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(1.18);
+  border: 1px solid var(--border-hairline);
+  box-shadow: var(--glass-highlight), var(--shadow-soft);
+}
+
+.glass-surface--elevated {
+  background: var(--glass-surface-elevated);
+  backdrop-filter: blur(var(--glass-blur-heavy)) saturate(1.2);
+  -webkit-backdrop-filter: blur(var(--glass-blur-heavy)) saturate(1.2);
+  border: 1px solid var(--border-hairline);
+  box-shadow: var(--glass-highlight), var(--shadow-elevated);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .athar-orb--primary,
+  .athar-orb--secondary {
+    animation: none;
+  }
+}

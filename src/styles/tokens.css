@@ -1,0 +1,63 @@
+:root {
+  --bg-canvas: #f9f8fc;
+  --bg-subtle: #f3f0f8;
+
+  --text-primary: #1e1726;
+  --text-secondary: #5a5166;
+  --text-muted: #887f94;
+
+  --royal-deep: #392056;
+  --royal-mid: #5b3b82;
+  --royal-hover: #492b6c;
+  --royal-tint: rgba(91, 59, 130, 0.075);
+  --royal-tint-strong: rgba(57, 32, 86, 0.13);
+  --royal-ring: rgba(91, 59, 130, 0.28);
+
+  --glass-surface: rgba(255, 255, 255, 0.68);
+  --glass-surface-elevated: rgba(255, 255, 255, 0.84);
+  --glass-surface-subtle: rgba(255, 255, 255, 0.48);
+  --glass-blur: 22px;
+  --glass-blur-heavy: 24px;
+
+  --border-hairline: rgba(57, 32, 86, 0.085);
+  --border-hairline-strong: rgba(57, 32, 86, 0.16);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.92);
+
+  --shadow-soft:
+    0 4px 24px -4px rgba(30, 23, 38, 0.045),
+    0 1px 3px rgba(30, 23, 38, 0.03);
+  --shadow-elevated:
+    0 18px 48px -12px rgba(30, 23, 38, 0.1),
+    0 4px 12px -2px rgba(57, 32, 86, 0.05);
+  --shadow-composer:
+    0 12px 36px -8px rgba(30, 23, 38, 0.075),
+    0 2px 6px rgba(57, 32, 86, 0.04);
+
+  --status-ready-bg: rgba(34, 122, 84, 0.09);
+  --status-ready-text: #1c6b48;
+  --status-warn-bg: rgba(168, 108, 22, 0.1);
+  --status-warn-text: #8c580b;
+  --status-error-bg: rgba(168, 42, 66, 0.09);
+  --status-error-text: #942238;
+  --status-progress-bg: rgba(91, 59, 130, 0.09);
+  --status-progress-text: #5b3b82;
+
+  --font-sans: 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
+  --font-serif-en: 'Newsreader', Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 26px;
+  --radius-pill: 999px;
+
+  --topbar-height: 64px;
+  --library-width: 320px;
+  --reading-max-width: 760px;
+
+  --ease-calm: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 160ms;
+  --duration-normal: 260ms;
+}

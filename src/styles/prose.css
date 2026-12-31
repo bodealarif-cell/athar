@@ -1,0 +1,143 @@
+.athar-prose {
+  color: var(--text-primary);
+  font-size: 1rem;
+  line-height: 1.88;
+  word-wrap: break-word;
+  overflow-wrap: anywhere;
+}
+
+.athar-prose > *:first-child { margin-top: 0; }
+.athar-prose > *:last-child { margin-bottom: 0; }
+
+.athar-prose h1,
+.athar-prose h2,
+.athar-prose h3,
+.athar-prose h4 {
+  color: var(--royal-deep);
+  font-weight: 600;
+  line-height: 1.45;
+  margin-top: 1.45em;
+  margin-bottom: 0.55em;
+  letter-spacing: -0.01em;
+}
+
+.athar-prose h1 { font-size: 1.32rem; }
+.athar-prose h2 { font-size: 1.18rem; }
+.athar-prose h3 { font-size: 1.06rem; }
+
+.athar-prose p {
+  margin-top: 0;
+  margin-bottom: 0.95em;
+}
+
+.athar-prose strong {
+  font-weight: 600;
+  color: var(--royal-deep);
+}
+
+.athar-prose ul,
+.athar-prose ol {
+  margin: 0.65em 0 1em;
+  padding-inline-start: 1.45em;
+}
+
+.athar-prose li {
+  margin-bottom: 0.42em;
+}
+
+.athar-prose li::marker {
+  color: var(--royal-mid);
+}
+
+.athar-prose blockquote {
+  margin: 1em 0;
+  padding: 0.65em 1em;
+  border-inline-start: 2.5px solid var(--royal-mid);
+  background: var(--royal-tint);
+  border-radius: var(--radius-xs);
+  color: var(--text-secondary);
+}
+
+.athar-prose hr {
+  border: 0;
+  height: 1px;
+  background: var(--border-hairline);
+  margin: 1.4em 0;
+}
+
+.athar-prose .table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 1em 0;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.athar-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.93rem;
+  text-align: start;
+}
+
+.athar-prose th,
+.athar-prose td {
+  padding: 0.65em 0.9em;
+  border-bottom: 1px solid var(--border-hairline);
+  vertical-align: top;
+}
+
+.athar-prose th {
+  background: rgba(91, 59, 130, 0.055);
+  color: var(--royal-deep);
+  font-weight: 600;
+}
+
+.athar-prose tr:last-child td {
+  border-bottom: 0;
+}
+
+.athar-prose code {
+  font-family: var(--font-mono);
+  font-size: 0.87em;
+  direction: ltr;
+  unicode-bidi: isolate;
+  background: rgba(57, 32, 86, 0.06);
+  color: var(--royal-deep);
+  padding: 0.14em 0.42em;
+  border-radius: 6px;
+}
+
+.athar-prose pre {
+  direction: ltr;
+  text-align: left;
+  overflow-x: auto;
+  margin: 1em 0;
+  padding: 0.95em 1.1em;
+  border-radius: var(--radius-sm);
+  background: rgba(30, 23, 38, 0.045);
+  border: 1px solid var(--border-hairline);
+}
+
+.athar-prose pre code {
+  background: transparent;
+  padding: 0;
+  font-size: 0.86rem;
+  line-height: 1.65;
+  color: var(--text-primary);
+}
+
+.athar-prose .katex {
+  direction: ltr;
+  unicode-bidi: isolate;
+  font-size: 1.04em;
+}
+
+.athar-prose .katex-display {
+  direction: ltr;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.65em 0.4em;
+  margin: 0.85em 0;
+}
